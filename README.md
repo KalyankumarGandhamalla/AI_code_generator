@@ -1,4 +1,4 @@
-﻿# ⚡ Mini AI Code Generator
+﻿# ⚡ AI Code Generator
 
 This is a full-stack project with a **React frontend** and a **Node.js + Express backend** that uses the OpenAI API to generate code based on prompts.
 
